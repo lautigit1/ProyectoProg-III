@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Ropa - Productos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-overlay"></div>
+
+    <div class="nav-overlay">
+        <div class="nav-overlay-header">
+            <a href="Home.html"><img src="img/Gemini_Generated_Image_qwh393qwh393qwh3.png" alt="Logo Tienda" class="logo"></a>
+            <div class="nav-overlay-close">&times;</div>
+        </div>
+        <div class="nav-overlay-content">
+            <a href="index.html?categoria=buzos">Buzos</a>
+            <a href="index.html?categoria=pantalones">Pantalones</a>
+            <a href="index.html?categoria=remeras">Remeras</a>
+            <a href="index.html?categoria=camisas">Camisas</a>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <div class="nav-left">
+                <div class="hamburger-menu">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+            <div class="nav-middle">
+                <a href="Home.html"><img src="img/Gemini_Generated_Image_qwh393qwh393qwh3.png" alt="Logo Tienda" class="logo"></a>
+            </div>
+            <div class="nav-right">
+                <a href="carrito.html" class="cart-button">
+                    Carrito <span id="cart-count">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="productos-container" class="product-grid three-cols"></section>
+        
+        <div id="carrito-flotante">
+            <div class="carrito-header">
+                <h3>Carrito de Compras</h3>
+            </div>
+            <div class="carrito-items"></div>
+            <div class="carrito-footer">
+                <p class="carrito-total">Total: <span id="carrito-total-precio">$0.00</span></p>
+                <a href="carrito.html" class="ver-carrito-btn">Ver Carrito Completo</a>
+                <button id="vaciar-carrito">Vaciar Carrito</button>
+            </div>
+        </div>
+
+        <button id="carrito-flotante-btn">
+            <img src="img/compra-carrito.png" alt="Icono de Carrito">
+        </button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

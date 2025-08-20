@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras - Tienda de Ropa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-overlay"></div>
+
+    <div class="nav-overlay">
+        <div class="nav-overlay-header">
+            <a href="Home.html"><img src="img/Gemini_Generated_Image_qwh393qwh393qwh3.png" alt="Logo Tienda" class="logo"></a>
+            <div class="nav-overlay-close">&times;</div>
+        </div>
+        <div class="nav-overlay-content">
+            <a href="index.html?categoria=buzos">Buzos</a>
+            <a href="index.html?categoria=pantalones">Pantalones</a>
+            <a href="index.html?categoria=remeras">Remeras</a>
+            <a href="index.html?categoria=camisas">Camisas</a>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <div class="nav-left">
+                <div class="hamburger-menu">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+            <div class="nav-middle">
+                <a href="Home.html"><img src="img/Gemini_Generated_Image_qwh393qwh393qwh3.png" alt="Logo Tienda" class="logo"></a>
+            </div>
+            <div class="nav-right">
+                <a href="carrito.html" class="cart-button">
+                    Carrito <span id="cart-count">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container" style="max-width: 900px; margin: 40px auto; padding: 20px;">
+        <h1 style="margin-bottom: 20px;">Resumen de tu Compra</h1>
+        <div id="carrito-detallado-container"></div>
+        <div style="text-align: right; margin-top: 30px;">
+            <h2 id="total-compra">Total: $0.00</h2>
+            <button class="btn" style="background-color: #28a745; color: white; border-color: #28a745;">Finalizar Compra</button>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+    <script src="carrito.js"></script>
+</body>
+</html>
